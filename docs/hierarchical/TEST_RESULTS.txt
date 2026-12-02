@@ -1,0 +1,67 @@
+Merged team release — offline verification
+53 passing offline tests; 4 SDK-dependent tests skipped (official SDK unavailable due to GitHub DNS).
+Original teammate test_roles.py: 10 passed separately; mock harness only.
+Git credential-pattern scan: no issues found in package.
+
+test_discrete_abstain_not_seat_seven (test_final.AdapterTests.test_discrete_abstain_not_seat_seven) ... ok
+test_joint_action_semantics (test_final.AdapterTests.test_joint_action_semantics) ... ok
+test_joint_forced_switch_one_reserve (test_final.AdapterTests.test_joint_forced_switch_one_reserve) ... ok
+test_lineup_validation (test_final.AdapterTests.test_lineup_validation) ... ok
+test_manager_controls_structured_battle (test_final.AdapterTests.test_manager_controls_structured_battle) ... ok
+test_manager_controls_werewolf_message (test_final.AdapterTests.test_manager_controls_werewolf_message) ... ok
+test_message_validates_recipients_lengths_and_duplicates (test_final.AdapterTests.test_message_validates_recipients_lengths_and_duplicates) ... ok
+test_resume_discussion_quota (test_final.AdapterTests.test_resume_discussion_quota) ... ok
+test_authoritative_public_death_names (test_final.FinalTests.test_authoritative_public_death_names) ... ok
+test_clock_and_bank (test_final.FinalTests.test_clock_and_bank) ... ok
+test_does_not_parse_public_text_as_private (test_final.FinalTests.test_does_not_parse_public_text_as_private) ... ok
+test_draft_legal_card_ranking (test_final.FinalTests.test_draft_legal_card_ranking) ... ok
+test_live_reference_without_dex (test_final.FinalTests.test_live_reference_without_dex) ... ok
+test_message_seq_and_redaction (test_final.FinalTests.test_message_seq_and_redaction) ... ok
+test_preview_reference_without_dex (test_final.FinalTests.test_preview_reference_without_dex) ... ok
+test_private_seer_text (test_final.FinalTests.test_private_seer_text) ... ok
+test_private_wolf_text (test_final.FinalTests.test_private_wolf_text) ... ok
+test_analyzer_cache (test_hierarchical.Tests.test_analyzer_cache) ... ok
+test_calculator_fallback_rejects_invalid (test_hierarchical.Tests.test_calculator_fallback_rejects_invalid) ... ok
+test_compact_is_json (test_hierarchical.Tests.test_compact_is_json) ... ok
+test_dedup_and_secret_removal (test_hierarchical.Tests.test_dedup_and_secret_removal) ... ok
+test_full_fallback (test_hierarchical.Tests.test_full_fallback) ... ok
+test_lineup_count (test_hierarchical.Tests.test_lineup_count) ... ok
+test_manager_only (test_hierarchical.Tests.test_manager_only) ... ok
+test_manager_overrides_calculator (test_hierarchical.Tests.test_manager_overrides_calculator) ... ok
+test_parallel_and_deadline (test_hierarchical.Tests.test_parallel_and_deadline) ... ok
+test_parser_only_server_roles (test_hierarchical.Tests.test_parser_only_server_roles) ... ok
+test_role_hard_constraints (test_hierarchical.Tests.test_role_hard_constraints) ... ok
+test_role_prior (test_hierarchical.Tests.test_role_prior) ... ok
+test_schema (test_hierarchical.Tests.test_schema) ... ok
+test_lineup_normalizes_and_rewards_support (test_team_merge.TeamMergeTests.test_lineup_normalizes_and_rewards_support) ... ok
+test_pokemon_manager_keeps_decision_authority (test_team_merge.TeamMergeTests.test_pokemon_manager_keeps_decision_authority) ... ok
+test_pokemon_stab_matchup_and_ally_warning (test_team_merge.TeamMergeTests.test_pokemon_stab_matchup_and_ally_warning) ... ok
+test_seer_reveal_is_advisory_and_verified_vote_first (test_team_merge.TeamMergeTests.test_seer_reveal_is_advisory_and_verified_vote_first) ... ok
+test_vote_history_contradictions_are_soft (test_team_merge.TeamMergeTests.test_vote_history_contradictions_are_soft) ... ok
+test_wolf_message_manager_override (test_team_merge.TeamMergeTests.test_wolf_message_manager_override) ... ok
+test_wolf_night_fallback_prefers_claimed_seer (test_team_merge.TeamMergeTests.test_wolf_night_fallback_prefers_claimed_seer) ... ok
+test_wolf_public_claims_private_excluded_and_no_substring (test_team_merge.TeamMergeTests.test_wolf_public_claims_private_excluded_and_no_substring) ... ok
+test_bridge_import_and_factory (test_upstream_integration.UpstreamIntegration.test_bridge_import_and_factory) ... skipped 'Official starter not installed; run bootstrap first'
+test_discrete_choice (test_upstream_integration.UpstreamIntegration.test_discrete_choice) ... skipped 'Official starter not installed; run bootstrap first'
+test_message_and_reasoning_types (test_upstream_integration.UpstreamIntegration.test_message_and_reasoning_types) ... skipped 'Official starter not installed; run bootstrap first'
+test_structured_lineup_and_doubles (test_upstream_integration.UpstreamIntegration.test_structured_lineup_and_doubles) ... skipped 'Official starter not installed; run bootstrap first'
+test_damage_and_ko (test_v2.V2.test_damage_and_ko) ... ok
+test_dex_annotations (test_v2.V2.test_dex_annotations) ... ok
+test_discussion_limits_stable_across_updates (test_v2.V2.test_discussion_limits_stable_across_updates) ... ok
+test_draft_deadline (test_v2.V2.test_draft_deadline) ... ok
+test_evidence_dedup (test_v2.V2.test_evidence_dedup) ... ok
+test_lineup_proxy (test_v2.V2.test_lineup_proxy) ... ok
+test_no_village_ranking_for_wolf (test_v2.V2.test_no_village_ranking_for_wolf) ... ok
+test_real_parallel_deadline (test_v2.V2.test_real_parallel_deadline) ... ok
+test_role_inference_from_night_legal_actions (test_v2.V2.test_role_inference_from_night_legal_actions) ... ok
+test_seer_hard_evidence_ranking (test_v2.V2.test_seer_hard_evidence_ranking) ... ok
+test_seven_player_test_prior (test_v2.V2.test_seven_player_test_prior) ... ok
+test_type_chart (test_v2.V2.test_type_chart) ... ok
+test_valid_joint_shortlist (test_v2.V2.test_valid_joint_shortlist) ... ok
+test_villager_hard_evidence_ranking (test_v2.V2.test_villager_hard_evidence_ranking) ... ok
+test_ww_computed_fallback (test_v2.V2.test_ww_computed_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 57 tests in 1.029s
+
+OK (skipped=4)
