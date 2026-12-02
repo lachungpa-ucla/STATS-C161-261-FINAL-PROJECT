@@ -29,3 +29,14 @@ htmlcov/
 .vscode/
 .idea/
 .DS_Store
+
+# Hierarchical agent private data
+.env
+.env.*
+!.env.example
+logs/
+*.jsonl
+.venv/
+__pycache__/
+*.pyc
+report/
